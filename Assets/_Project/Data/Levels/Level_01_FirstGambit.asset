@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8caeb50b621b28478d041ba83002253, type: 3}
+  m_Name: Level_01_FirstGambit
+  m_EditorClassIdentifier: 
+  levelTitle: 'Level 1: Trik Pertama'
+  arnoldBriefing: Jika kamu main normal (lindungi Pemanah), kita malah MENANG! Korbankan
+    sebagian pasukan agar kita kalah tapi tetap membunuh minimal 1 musuh.
+  conditionType: 0
+  conditionTargetValue: 1
+  conditionDescription: Bunuh minimal 1 unit musuh sebelum pasukanmu habis.
+  enemyUnits:
+  - unitStats: {fileID: 11400000, guid: ab715444a58685f419c4a36739b43abc, type: 2}
+    col: 1
+    row: 3
+  - unitStats: {fileID: 11400000, guid: ab715444a58685f419c4a36739b43abc, type: 2}
+    col: 3
+    row: 3
+  - unitStats: {fileID: 11400000, guid: 06baa7f7aad8fa343b281a906b67852c, type: 2}
+    col: 5
+    row: 3
+  playerUnits:
+  - {fileID: 11400000, guid: e245643b3b722a74fbf2e54f4a2834b5, type: 2}
+  - {fileID: 11400000, guid: ab715444a58685f419c4a36739b43abc, type: 2}
+  - {fileID: 11400000, guid: 06baa7f7aad8fa343b281a906b67852c, type: 2}
